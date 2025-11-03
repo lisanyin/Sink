@@ -1,5 +1,5 @@
 <template>
-  <div
+  <!-- <div
     class="
       mx-auto my-12 flex max-w-4xl flex-col items-center rounded-lg bg-black p-8
       text-center
@@ -31,5 +31,5 @@
         {{ $t('home.cta.button') }}
       </HomeLink>
     </div>
-  </div>
+  </div> -->
 </template>

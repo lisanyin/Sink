@@ -6,7 +6,7 @@ const { twitter } = useAppConfig()
 </script>
 
 <template>
-  <a
+  <!-- <a
     :href="twitter"
     target="_blank"
     title="X(Twitter)"
@@ -22,5 +22,5 @@ const { twitter } = useAppConfig()
     />
     <span>{{ $t('home.twitter.follow') }}</span>
     <ArrowRight class="h-4 w-4" />
-  </a>
+  </a> -->
 </template>
