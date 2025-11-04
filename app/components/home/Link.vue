@@ -36,7 +36,7 @@ const styles = {
 </script>
 
 <template>
-  <a
+  <!-- <a
     :href="href"
     class="
       rounded text-center ring-gray-200 ring-offset-2 transition
@@ -51,5 +51,5 @@ const styles = {
     v-bind="$attrs"
   >
     <slot />
-  </a>
+  </a> -->
 </template>
