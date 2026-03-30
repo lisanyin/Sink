@@ -37,7 +37,7 @@ const features = computed(() => [
 </script>
 
 <template>
-  <main
+  <!-- <main
     class="
       pt-16
       md:py-12
@@ -90,5 +90,5 @@ const features = computed(() => [
         </div>
       </div>
     </div>
-  </main>
+  </main> -->
 </template>

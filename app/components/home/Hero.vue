@@ -7,7 +7,7 @@ const { title, description, github } = useAppConfig()
 </script>
 
 <template>
-  <main
+  <!-- <main
     class="
       grid place-items-center pt-8 pb-8
       md:py-12
@@ -72,5 +72,5 @@ const { title, description, github } = useAppConfig()
         v-html="heroImg"
       />
     </div>
-  </main>
+  </main> -->
 </template>
